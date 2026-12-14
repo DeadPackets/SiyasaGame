@@ -14,7 +14,7 @@
 
 ## Global Constraints
 
-- All new code lives in `table/` on branch `restart` (worktree `/Users/deadpackets/workspace/UnitedStatesOfJev/.worktrees/restart`). No file of v4 (`src/`, `worker/`, root configs) changes.
+- All new code lives in `table/` on branch `restart` (worktree `/Users/deadpackets/workspace/SiyasaGame/.worktrees/restart`). No file of v4 (`src/`, `worker/`, root configs) changes.
 - No world fact in code. Code holds game rules; names, numbers and text of a world come from the pack. The only player-facing words in the engine are rule words ("Talk to a faction", "Address the nation", the rules lines of `describe.ts`).
 - Every rule number lives in `table/engine/tune.ts` (`TUNE`, `PRESETS`). Balance changes touch only that file, never pack data (owner, 2026-09-27: "Never hand-tune a fixture's lines or supports to make the balance pass").
 - Determinism: the same pack, seed and inputs give the same state. The engine never calls `Math.random` or `Date`.
@@ -91,8 +91,8 @@
 - [ ] **Step 1: Copy the packs and add the tsconfig**
 
 ```bash
-cd /Users/deadpackets/workspace/UnitedStatesOfJev/.worktrees/restart
-G=/Users/deadpackets/workspace/UnitedStatesOfJev/docs/mocks/gen/out
+cd /Users/deadpackets/workspace/SiyasaGame/.worktrees/restart
+G=/Users/deadpackets/workspace/SiyasaGame/docs/mocks/gen/out
 mkdir -p table/packs/egypt-2011 table/packs/mars-2091 table/engine table/bots
 cp $G/egypt-2011-v4/{world,deck,skin,music.brief}.json table/packs/egypt-2011/
 cp $G/eval/mars-colony-2091/world-opus-medium/world.json table/packs/mars-2091/world.json

@@ -2811,7 +2811,7 @@ console.log("wrote worker/fixtures/*.json and .wrangler/fixtures.sql");
 
 - [ ] **Step 4: Generate the fixtures**
 
-Run: `bun scripts/era-fixture.ts /Users/deadpackets/workspace/UnitedStatesOfJev/docs/mocks/v4`
+Run: `bun scripts/era-fixture.ts /Users/deadpackets/workspace/SiyasaGame/docs/mocks/v4`
 Expected:
 
 ```

@@ -757,7 +757,7 @@ git commit -m "Stage B calls: reactions, the duel, vote intent, replies, drafts,
 - [ ] **Step 1: Write the dev config, uncommitted**
 
 ```bash
-cd /Users/deadpackets/workspace/UnitedStatesOfJev/.worktrees/any-polity
+cd /Users/deadpackets/workspace/SiyasaGame/.worktrees/any-polity
 python3 - <<'PY'
 import json, re
 src = open("wrangler.jsonc").read()
@@ -1822,7 +1822,7 @@ git commit -m "Campaign turns with two levers and an honest band"
 
 **Files:**
 - Modify: `README.md`, `DESIGN.md`, `docs/experiments.md`, `.superpowers/sdd/.../progress.md`
-- Memory: `/Users/deadpackets/.claude/projects/-Users-deadpackets-workspace-UnitedStatesOfJev/memory/united-states-of-jev-project.md`
+- Memory: `/Users/deadpackets/.claude/projects/-Users-deadpackets-workspace-SiyasaGame/memory/united-states-of-jev-project.md`
 
 - [ ] **Step 1: Full scripted run**
 

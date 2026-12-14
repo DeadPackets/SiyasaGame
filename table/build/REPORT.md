@@ -78,7 +78,7 @@ Total spend: **about $6.9 of the $15 cap**. That is $6.06 for run 2, about $0.7 
 
 Rerun the build with `bun scripts/build-world.ts "<prompt>" <slug>` from `table/`. To check it worked, confirm that the last line of `build/out/<slug>/run.log` shows 0 errors for the merged deck, and that `metrics.json` has `checkPack: []`.
 
-Files are in `/Users/deadpackets/workspace/UnitedStatesOfJev/.worktrees/restart/table/`:
+Files are in `/Users/deadpackets/workspace/SiyasaGame/.worktrees/restart/table/`:
 - `build/check.mjs`
 - `build/skin-check.ts`
 - `build/reach.ts`
